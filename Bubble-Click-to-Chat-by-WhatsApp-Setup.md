@@ -19,3 +19,5 @@
 * Bubble also shows fields for adding dev keys (i.e. "channel - dev.", and "prompt-text - dev."). You can leave them blank.
 
 That's it! Refresh your Bubble web app page, and you should see a chat bubble on bottom right.
+
+User inquires can be seen and replied-to from https://app.sociocs.com or [mobile app](https://mobileapps.page.link/sociocs). **Don't forget to enable browser and mobile app notifications, so that you can reply to your users/customers right away.**
