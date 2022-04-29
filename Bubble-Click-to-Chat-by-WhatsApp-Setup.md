@@ -9,7 +9,7 @@
 ### Sociocs
 * Sign up or login on https://app.sociocs.com.
 * Select "WhatsApp (with Twilio)" or "WhatsApp (with Gupshup)" in the "Connect a new channel" page. If you are an existing user, after logging in, click on "Channels" menu on the top, click on "+" button to go to the "Connect a new channel" page.
-* Finish the channel setup by following the instructions on selected channel setup page.
+* Finish the channel setup by following the instructions on the selected channel setup page.
 * Go to "Connect a new channel" page again (click on "Channels" on the top menu, and click on "+" button), and select "Click to Chat by WhatsApp". Enter information and click "Next".
 * You should see a code sample, find these values in the code sample: "data-channel", and "data-prompt-text". These fields are referred without "data-" prefix in the below steps (e.g. "data-channel" is referred as "channel" etc.)
 
